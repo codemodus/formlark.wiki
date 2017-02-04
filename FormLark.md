@@ -25,7 +25,7 @@ As of 2017-02-03 @ 16:55 commit 3938d7f9f5bb09b32d7869f3b7013ca3be614af9...
 
 4. Send a message to a User.
  - POST api.formlark.localhost/user/{id}/message
- - Headers: None
+ - Headers: typical (Content-Type, etc.)
  - Body: { "message": { "form": { "testing": "Testing this out.", "_replyto": "email@site.example" } } }
  - Returns: Message
  - Notes: 
