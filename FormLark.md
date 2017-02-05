@@ -2,6 +2,22 @@
 
 As of 2017-02-03 @ 16:55 commit 3938d7f9f5bb09b32d7869f3b7013ca3be614af9...
 
+## Startup
+
+    Available flags:
+        -front-fs
+            run front using non-embedded assets
+        -http string
+            port to listen on for http requests (default ":54541")
+        -prof-cpu string
+            location to dump CPU profile
+        -prof-mem string
+            location to dump memory profile
+        -stats-cyc duration
+            report memory stats with cycle length
+
+! For local front-end development run "formlark --front-fs" from the project root. This process can be left running while working. Any changes to front-end files will show up upon subsequent browser refresh calls.
+
 ## First Steps
 
 1. Admin Authorization
